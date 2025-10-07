@@ -23,6 +23,8 @@
 
   6.Конец
 
+Блок-схема
+
 <img width="2924" height="2324" alt="image" src="https://github.com/user-attachments/assets/8fa81b63-a772-43a9-aca0-b7d7070c5210" />
 
 [Лаб4.drawio](https://github.com/user-attachments/files/22727545/4.drawio)
